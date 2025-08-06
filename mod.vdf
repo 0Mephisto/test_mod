@@ -1,0 +1,8 @@
+"mod"
+{
+	"name" "Test Mod"
+	"id" "test_mod"
+	"description" "Simplest example of a mod"
+	"version" "1.0.0"
+	"author" "aaaa"
+}
